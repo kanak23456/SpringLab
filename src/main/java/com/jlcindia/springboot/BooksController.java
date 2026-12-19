@@ -22,12 +22,14 @@ public class BooksController {
 		Book mybook3=new Book(103, "Master Angular", "Kanak Lata", 1000.0, "JLC");
 		Book mybook4=new Book(104, "Master React", "Kanak Lata", 1000.0, "JLC");
 		Book mybook5=new Book(105, "Master Java Full Stack", "Kanak Lata", 1000.0, "JLC");
+                Book mybook6=new Book(106, "Master Java Full Stack2", "Kanak Lata", 3000.0, "JLC");
 
 		blist.add(mybook1);
 		blist.add(mybook2);
 		blist.add(mybook3);
 		blist.add(mybook4);
 		blist.add(mybook5);
+                blist.add(mybook6);
 		
 		session.setAttribute("MyBooks", blist);
 		return "booksList";
